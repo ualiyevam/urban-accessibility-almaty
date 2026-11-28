@@ -22,6 +22,8 @@ This project examines **straight-line proximity** to selected general schools, c
 | Analysis grid | 1 km spatial grid; 832 cells (655 with a valid population denominator) |
 | Coordinate reference system | WGS 1984 UTM Zone 43N (EPSG:32643) |
 
+**Population data source:** WorldPop, Kazakhstan 2025 constrained population counts (R2025A v1), approximately 100 m resolution, EPSG:4326. Source file: `kaz_pop_2025_CN_100m_R2025A_v1.tif`. The raster was clipped to the Almaty study area using ArcGIS Pro on 6 November 2026.
+
 The facility counts refer to this study's selected analytical sample, **not** a complete official register of operating services.
 
 ## Methods
