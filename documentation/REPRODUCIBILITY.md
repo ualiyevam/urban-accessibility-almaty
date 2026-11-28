@@ -20,6 +20,8 @@ This document describes the analytical logic, principal parameters, exported tab
 | WorldPop 2025 | Population estimation | Population surface used in the analysis |
 | Analysis grid | Spatial comparison | 1 km grid, 832 unique cells |
 
+**WorldPop provenance:** The population input was identified in ArcGIS Pro Geoprocessing History as `kaz_pop_2025_CN_100m_R2025A_v1.tif`. It was clipped using the Clip Raster tool on 6 November 2026, producing `Almaty_Population_2025` (EPSG:4326, 0.000833° cell size).
+
 These facility inventories are **analytical samples**, not verified citywide registers. Source record IDs, extraction dates, licensing, and exact population raster metadata must be confirmed from the original project before redistributing source or derivative GIS layers.
 
 ## Analytical workflow (documented logic)
