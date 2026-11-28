@@ -87,6 +87,8 @@ The facility counts refer to this study's selected analytical sample, **not** a 
 
 ## Reproducibility and data attribution
 
+[View methodology and reproducibility documentation](documentation/REPRODUCIBILITY.md)
+
 The report, map PDFs and aggregate result tables document the analytical outputs. The project does not yet include a fully automated, independently reproducible pipeline: the exact source-item identifiers, acquisition dates and versions should be checked against the original ArcGIS Pro project before source data or derivative spatial files are redistributed.
 
 **Data providers:** [WorldPop](https://hub.worldpop.org/) · [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · ArcGIS Online-derived school data · Esri Light Gray Canvas basemap (map attributions appear on exported figures).
