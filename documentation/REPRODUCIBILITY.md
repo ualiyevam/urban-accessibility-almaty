@@ -22,6 +22,8 @@ This document describes the analytical logic, principal parameters, exported tab
 
 **WorldPop provenance:** The population input was identified in ArcGIS Pro Geoprocessing History as `kaz_pop_2025_CN_100m_R2025A_v1.tif`. It was clipped using the Clip Raster tool on 6 November 2026, producing `Almaty_Population_2025` (EPSG:4326, 0.000833° cell size).
 
+**Administrative boundary provenance:** The Almaty boundary was extracted from the `KAZ_OSM_BORDER_LVL2` layer of the OpenStreetMap-derived Administrative boundaries of Kazakhstan ArcGIS Feature Service using Export Features on 31 October 2026. The resulting `Almaty_city_boundaries` feature class was projected to EPSG:32643 using the Project tool, producing `Almaty_Boundary_UTM43N`.
+
 These facility inventories are **analytical samples**, not verified citywide registers. Source record IDs, extraction dates, licensing, and exact population raster metadata must be confirmed from the original project before redistributing source or derivative GIS layers.
 
 ## Analytical workflow (documented logic)
