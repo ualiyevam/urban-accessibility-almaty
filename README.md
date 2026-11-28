@@ -24,6 +24,10 @@ This project examines **straight-line proximity** to selected general schools, c
 
 **Population data source:** WorldPop, Kazakhstan 2025 constrained population counts (R2025A v1), approximately 100 m resolution, EPSG:4326. Source file: `kaz_pop_2025_CN_100m_R2025A_v1.tif`. The raster was clipped to the Almaty study area using ArcGIS Pro on 6 November 2026.
 
+**Administrative boundary source:** Administrative boundaries of Kazakhstan, an OpenStreetMap-derived dataset published on ArcGIS Online (2025). The `KAZ_OSM_BORDER_LVL2` layer was used to extract the Almaty study boundary on 31 October 2026 and subsequently projected to WGS 1984 UTM Zone 43N (EPSG:32643).
+
+Source: https://www.arcgis.com/home/item.html?id=e7c6ab14781c4729a1cb20ffef9cde0d
+
 The facility counts refer to this study's selected analytical sample, **not** a complete official register of operating services.
 
 ## Methods
