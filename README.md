@@ -59,16 +59,16 @@ The facility counts refer to this study's selected analytical sample, **not** a 
 | --- | --- |
 | [01 — School proximity gaps](maps/Map_01_School_Proximity_Gaps.pdf) | Selected schools and areas beyond 1 km |
 | [02 — Healthcare proximity](maps/Map_02_Healthcare_Proximity.pdf) | Clinic and hospital locations with 1 km / 3 km buffers |
-| [03 — Healthcare coverage gaps](maps/Map_03_Healthcare_Coverage_Gaps.pdf) | Areas beyond the main healthcare thresholds |
+| [03 — Healthcare coverage gaps](maps/LAYOUT_03_Healthcare_Gaps.pdf) | Areas beyond the main healthcare thresholds |
 | [04 — Combined service gaps](maps/Map_04_Combined_Service_Gaps.pdf) | School + clinic and school + hospital gap zones |
-| [05 — Population equity grid](maps/Map_05_Population_Equity_Grid.pdf) | Grid-cell shares of residents in combined gap zones |
+| [05 — Population equity grid](maps/LAYOUT_05_Population_Equity_Grid.pdf) | Grid-cell shares of residents in combined gap zones |
 | [06 — Priority index](maps/Map_06_Priority_Areas.pdf) | Combined score and high-score cells |
 
 ### Selected map outputs
 
 ![Combined school and healthcare proximity gaps](maps/Map_04_Combined_Service_Gaps.png)
 
-![Population exposure in the 1 km analysis grid](maps/Map_05_Population_Equity_Grid.png)
+![Population exposure in the 1 km analysis grid](maps/LAYOUT_05_Population_Equity_Grid.png)
 
 ## Research report and tables
 
